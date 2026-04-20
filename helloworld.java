@@ -1,0 +1,1 @@
+This is my first Java program. It prints "Hello, World!" to the console and send it to the github repository.
